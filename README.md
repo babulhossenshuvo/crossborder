@@ -1,4 +1,4 @@
-# JackPod ERP System
+# Cross Border ERP System
 
 A comprehensive Enterprise Resource Planning (ERP) system built with React, TypeScript, and Vite. This modern web application provides a complete solution for managing dropshipping operations, warehouses, logistics, finances, and more.
 
@@ -198,3 +198,4 @@ This project is proprietary software. All rights reserved.
 ---
 
 **Built with ❤️ using React + TypeScript + Vite**
+# crossborder
